@@ -1,0 +1,1 @@
+my expectation is that only the secret scanner will run since this is not an SCA or IaC type file
